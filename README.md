@@ -1,4 +1,4 @@
-# Projet 10 - Recherche Operationnelle : Make-or-Buy
+# Projet 10 - Recherche Operationnelle : Développement interne ou externalisation de composants logiciels
 
 Projet académique réalisé dans le cadre du module Recherche Opérationnelle à l’ENSAM Casablanca, filière IAGI S1, année universitaire 2026–2027.
 
@@ -24,7 +24,7 @@ crise_IA.py    scénarios de baisse de capacité de l’équipe IA
 main.py        exécution principale et exports
 tests/         tests de non-régression unittest
 requirements.txt
-results/       fichiers générés (ignorés par Git)
+results/       fichiers générés
 ```
 
 ## Prérequis
