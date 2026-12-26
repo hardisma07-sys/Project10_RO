@@ -29,11 +29,12 @@ results/       fichiers générés
 
 ## Prérequis
 
-- Python 3.12.3 (version validée dans l’environnement Cloud)
+- Python
 - Les versions figées dans `requirements.txt` :
   - `pulp==2.9.0`
   - `numpy==2.3.5`
   - `pandas==2.3.3`
+  - `openpyxl==3.1.5`
 
 ## Installation et exécution
 
